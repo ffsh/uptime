@@ -4,22 +4,23 @@
     "url": "https://freifunk-suedholstein.de",
     "icon": "https://icons.duckduckgo.com/ip3/freifunk-suedholstein.de.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.45%",
     "time": 1092,
     "timeDay": 879,
-    "timeWeek": 749,
+    "timeWeek": 755,
     "timeMonth": 759,
     "timeYear": 1040,
     "dailyMinutesDown": {
       "2026-02-25": 39,
       "2026-09-05": 562,
       "2026-09-04": 1440,
-      "2026-09-03": 859
+      "2026-09-03": 859,
+      "2026-12-09": 10
     }
   },
   {
@@ -35,7 +36,7 @@
     "uptimeYear": "99.44%",
     "time": 765,
     "timeDay": 756,
-    "timeWeek": 655,
+    "timeWeek": 664,
     "timeMonth": 635,
     "timeYear": 731,
     "dailyMinutesDown": {
@@ -51,22 +52,23 @@
     "url": "https://firmware.freifunk-suedholstein.de",
     "icon": "https://icons.duckduckgo.com/ip3/firmware.freifunk-suedholstein.de.ico",
     "slug": "firmware",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.45%",
     "time": 746,
     "timeDay": 757,
-    "timeWeek": 639,
+    "timeWeek": 645,
     "timeMonth": 627,
     "timeYear": 713,
     "dailyMinutesDown": {
       "2026-02-25": 38,
       "2026-09-05": 562,
       "2026-09-04": 1440,
-      "2026-09-03": 855
+      "2026-09-03": 855,
+      "2026-12-09": 5
     }
   },
   {
@@ -74,22 +76,23 @@
     "url": "https://install.freifunk-suedholstein.de",
     "icon": "https://icons.duckduckgo.com/ip3/install.freifunk-suedholstein.de.ico",
     "slug": "installer",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.45%",
     "time": 737,
     "timeDay": 751,
-    "timeWeek": 601,
+    "timeWeek": 605,
     "timeMonth": 597,
     "timeYear": 705,
     "dailyMinutesDown": {
       "2026-02-25": 38,
       "2026-09-05": 562,
       "2026-09-04": 1440,
-      "2026-09-03": 854
+      "2026-09-03": 854,
+      "2026-12-09": 0
     }
   },
   {
@@ -105,7 +108,7 @@
     "uptimeYear": "99.40%",
     "time": 985,
     "timeDay": 1020,
-    "timeWeek": 851,
+    "timeWeek": 871,
     "timeMonth": 848,
     "timeYear": 951,
     "dailyMinutesDown": {
